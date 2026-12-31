@@ -10,6 +10,12 @@ The host application authenticates users, authorizes access and selects the busi
 
 Target formats: JavaScript, React, Web Component, WordPress, PrestaShop, Electron, Windows .NET, React Native for Android and native Android (Kotlin/Java). These targets are not a certification of compatibility.
 
+## Private testing
+
+**31 December 2026 · private kit 22.1.** All nine modules passed extraction and integrity checks. WordPress and PrestaShop were also installed through their admin interfaces. The two users resumed their conversation after both pages reloaded, with the original history intact.
+
+This is not a production certification. Read the [test results and limitations](VALIDATION.md#english) before planning a pilot.
+
 [Integration checklist](INTEGRATION.md) · [Security](SECURITY.md)
 
 Proprietary engine and operator tools are not distributed here.

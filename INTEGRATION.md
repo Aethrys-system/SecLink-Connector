@@ -10,7 +10,15 @@ Ce guide décrit un parcours métier, pas une API stable. This is a workflow, no
 | 4 · Reprise / Resume | Retrouver la même conversation sans dupliquer l’envoi. / Resume without duplicating a message. |
 | 5 · Sortie / Exit | Retirer la vue, arrêter la session et masquer les données lors du changement de compte. / Detach the view, end the session and isolate the next user. |
 
-### État des essais privés / Private test status
+## Préparer un pilote / Planning a pilot
+
+1. **Choisir un cas concret.** Par exemple, deux agents d’une même entreprise échangent depuis une intervention. Tester aussi le refus d’accès depuis une autre entreprise. / Choose one workflow. Include a denied cross-tenant access attempt.
+2. **Distinguer les états.** Vérifier les libellés « en attente » et « reçu » lors d’une coupure. / Check pending and delivered states during an interruption.
+3. **Vérifier la reprise.** Recharger les deux clients, puis changer de compte. Le fil doit être conservé pour son propriétaire et masqué pour le suivant. / Reload both clients, then switch accounts. Preserve the owner’s thread without exposing it to the next user.
+
+[Résultats au 31 décembre 2026 / Latest test results](VALIDATION.md)
+
+## Étape précédente / Previous milestone
 
 **29 décembre 2026 — En développement.** Les neuf formats ont passé le contrôle d’extraction. Cela ne signifie pas que chaque plateforme est prête pour la production.
 

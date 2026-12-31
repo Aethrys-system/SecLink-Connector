@@ -6,7 +6,7 @@
 
 Une technicienne ouvre son intervention, sélectionne un collègue et lui demande une précision. La réponse reste dans le fil de discussion : elle ne modifie ni le bon d’intervention, ni le statut de la commande.
 
-### Où commence et où s’arrête le connecteur ?
+## Où commence et où s’arrête le connecteur ?
 
 | Responsabilité | Principe prévu |
 | --- | --- |
@@ -16,9 +16,15 @@ Une technicienne ouvre son intervention, sélectionne un collègue et lui demand
 
 Le modèle vise une connexion directe entre appareils. Si elle est impossible, l’interface doit rendre l’attente visible. Une simple présence en ligne ne constitue pas un accusé de réception.
 
-### Intégrations visées
+## Intégrations visées
 
 Web (JavaScript, React, composant Web), WordPress, PrestaShop, Windows (Electron et .NET), Android (React Native et bibliothèque native Kotlin/Java). Ces neuf formats sont des cibles, pas une liste de compatibilités certifiées.
+
+## Où en sont les essais ?
+
+**31 décembre 2026 · kit privé 22.1.** Les neuf modules ont été extraits et vérifiés. WordPress et PrestaShop ont aussi été installés depuis leurs interfaces d’administration. Les deux utilisateurs ont pu reprendre leur échange après le rechargement simultané des pages, sans perdre le fil de la conversation.
+
+Ces résultats ne constituent pas une certification de production. Consultez le [bilan des essais et ses limites](VALIDATION.md) avant de préparer un pilote.
 
 [Préparer une intégration](INTEGRATION.md) · [Signaler un problème de sécurité](SECURITY.md)
 
